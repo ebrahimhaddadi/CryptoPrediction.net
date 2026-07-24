@@ -1,0 +1,6 @@
+@CryptoPrediction.Api_HostAddress = http://localhost:5069
+
+GET {{CryptoPrediction.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

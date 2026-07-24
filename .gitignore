@@ -1,0 +1,18 @@
+# Build outputs
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Secrets & config
+appsettings.Development.json
+*.pfx
+*.p12
+
+# EF Core migrations temp
+*.db
+*.db-shm
+*.db-wal

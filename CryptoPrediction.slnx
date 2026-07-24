@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CryptoPrediction.Api/CryptoPrediction.Api.csproj" />
+  <Project Path="CryptoPrediction.Application/CryptoPrediction.Application.csproj" />
+  <Project Path="CryptoPrediction.Domain/CryptoPrediction.Domain.csproj" />
+  <Project Path="CryptoPrediction.Infrastructure/CryptoPrediction.Infrastructure.csproj" />
+  <Project Path="CryptoPrediction.IoC/CryptoPrediction.IoC.csproj" />
+</Solution>
